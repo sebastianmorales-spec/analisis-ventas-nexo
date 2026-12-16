@@ -4,6 +4,8 @@
 ![SQL](https://img.shields.io/badge/SQL-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
+![Dashboard](imagenes/dashboard.png)
+
 ## 🎯 Problema de negocio
 La gerencia comercial de Distribuidora Nexo necesitaba saber cómo evolucionaron las ventas durante 2025 y qué vendedores cumplieron su meta, para definir las metas e incentivos de 2026.
 
@@ -32,6 +34,17 @@ Meta Total = SUM ( metas_2025[Meta_CLP] )
 ```
 
 
+### Modelo de datos
+![Modelo](imagenes/modelo.png)
+ 
+### Medidas principales
+```dax
+Venta Total = SUM ( ventas_2025[Monto_CLP] )
+Meta Total = SUM ( metas_2025[Meta_CLP] )
+% Cumplimiento = DIVIDE ( [Venta Total], [Meta Total] )
+```
+
+
 ## 💡 Resultados e insights
 - La venta 2025 fue de $454,8 millones, con un cumplimiento global de 100,5% sobre la meta.
 - Diciembre fue el mejor mes ($55,8 millones), cerca de 1,5 veces el promedio mensual; enero y febrero fueron los más bajos.
@@ -42,6 +55,9 @@ Meta Total = SUM ( metas_2025[Meta_CLP] )
 ## 📁 Estructura del repositorio
 ```
 datos/   ← archivos de origen (CSV)
+dashboard/   ← archivo .pbix
+imagenes/    ← capturas para el README
+
 ```
 
 ## 👤 Autor
