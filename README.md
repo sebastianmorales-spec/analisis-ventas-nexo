@@ -42,9 +42,6 @@ Meta Total = SUM ( metas_2025[Meta_CLP] )
 ## 📁 Estructura del repositorio
 ```
 datos/   ← archivos de origen (CSV)
-dashboard/   ← archivo .pbix
-imagenes/    ← capturas para el README
-
 ```
 
 ## 👤 Autor
