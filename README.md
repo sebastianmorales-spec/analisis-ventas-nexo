@@ -4,9 +4,6 @@
 ![SQL](https://img.shields.io/badge/SQL-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-![Dashboard](imagenes/dashboard.png)
-![Navegación del dashboard](imagenes/dashbordgif.gif)
-
 ## 🎯 Problema de negocio
 La gerencia comercial de Distribuidora Nexo necesitaba saber cómo evolucionaron las ventas durante 2025 y qué vendedores cumplieron su meta, para definir las metas e incentivos de 2026.
 
