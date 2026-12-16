@@ -53,11 +53,21 @@ Meta Total = SUM ( metas_2025[Meta_CLP] )
 - Paula Vargas quedó en 94,6% y cumplió solo 4 de 12 meses: es el foco de apoyo para 2026.
 - Abarrotes y Bebidas concentran el 67,6% de la venta.
 
+## 🔗 Archivos del proyecto
+- [Consultas SQL](sql/consultas_ventas.sql)
+- [Notebook de análisis en Python](notebooks/analisis_ventas.ipynb)
+- [Dashboard de Power BI (.pbix)](dashboard/dashboard_ventas_nexo.pbix)
+
+
 ## 📁 Estructura del repositorio
 ```
-datos/   ← archivos de origen (CSV)
-dashboard/   ← archivo .pbix
-imagenes/    ← capturas para el README
+datos/            ← archivos de origen (CSV)
+sql/              ← consultas SQL
+notebooks/        ← análisis en Python
+dashboard/        ← archivo .pbix
+imagenes/         ← capturas para el README
+requirements.txt  ← librerías de Python
+
 
 ```
 
