@@ -19,7 +19,7 @@ Datos ficticios de 2025: 477 ventas de 8 vendedores en 4 regiones y 5 categoría
 | `datos/metas_2025.csv` | Meta mensual de cada vendedor |
 
 ## 🛠️ Proceso
-1. Revisión de los datos: tipos, duplicados y valores vacíos.
+1. Revisión de los datos: estructura y tipos de cada columna.
 2. Consultas SQL para calcular ventas por mes y cumplimiento por vendedor.
 3. Análisis exploratorio en Python (pandas y matplotlib).
 4. Dashboard en Power BI con medidas de venta, meta y cumplimiento.
