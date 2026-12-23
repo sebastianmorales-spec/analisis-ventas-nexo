@@ -34,18 +34,6 @@ Meta Total = SUM ( metas_2025[Meta_CLP] )
 % Cumplimiento = DIVIDE ( [Venta Total], [Meta Total] )
 ```
 
-
-### Modelo de datos
-![Modelo](imagenes/modelo.png)
- 
-### Medidas principales
-```dax
-Venta Total = SUM ( ventas_2025[Monto_CLP] )
-Meta Total = SUM ( metas_2025[Meta_CLP] )
-% Cumplimiento = DIVIDE ( [Venta Total], [Meta Total] )
-```
-
-
 ## 💡 Resultados e insights
 - La venta 2025 fue de $454,8 millones, con un cumplimiento global de 100,5% sobre la meta.
 - Diciembre fue el mejor mes ($55,8 millones), cerca de 1,5 veces el promedio mensual; enero y febrero fueron los más bajos.
@@ -72,4 +60,4 @@ requirements.txt  ← librerías de Python
 ```
 
 ## 👤 Autor
-Sebastián Morales · [LinkedIn](https://www.linkedin.com/in/tu-perfil)
+Sebastián Morales · [LinkedIn](https://www.linkedin.com/in/sebastian-morales-martinez/)
